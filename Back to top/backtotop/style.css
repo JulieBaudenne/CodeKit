@@ -1,0 +1,30 @@
+/* 
+toujours commencé par le body et le style de la typoµ
+
+Mobile d'abord pour led :@
+*/
+
+body{
+    font-family: "Kulim Park", sans-serif;
+    font-size: 18px;
+    line-height: 1.5; /*1,5 x 18px */
+    color: #2A2A2A;
+    margin: 0;
+
+    height: 3000px; /* juste pour la demo */
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.backtotop{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: none;
+}
+
+.backtotop--show{
+    display: inline;
+}
